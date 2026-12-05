@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta name="author" content="Nikki Buffington">
+    <meta charset="utf-8">
+    <!--<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">-->
+
+    <!-- Load JQuery and Bootstrap. They are javascript libraries that handle the layouting.-->
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css" integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous">
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js" integrity="sha256-CSXorXvZcTkaix6Yvo6HppcZGetbYMGWSFlBw8HfCJo=" crossorigin="anonymous"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js" integrity="sha384-UO2eT0CpHqdSJQ6hJty5KVphtPhzWj9WO1clHTMGa3JDZwrnQq4sF86dIHNDz0W1" crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js" integrity="sha384-JjSmVgyd0p3pXB1rRibZUAYoIIy6OrQ6VrjIEaFf/nJGzIxFDsf4x0xIM+B07jRM" crossorigin="anonymous"></script>
+
+    <title>Buffer Overflow Program</title>
+
+    <!-- The nav bar -->
+    <script> $(function(){$("#header").load("header.html");});</script>
+
+    <!-- Import the css file, which defines how the website looks -->
+    <link href="css/main.css" rel="stylesheet">
+
+</head>
+
+
+<!-- Define the elements to display -->
+<body>
+
+    <!-- Placeholder for the header with the nav bar -->
+    <div id="header"></div>
+
+    <div class="column">
+        
+﻿       <h1>Buffer Overflow Program</h1>
+
+        <p>The Buffer Overflow Program focuses on security through input validation and bookkeeping through a simple SQLite database.</p>
+        <p>After <a href="code_review.html">code reviewing</a> the original program, I separated what was initially only a main function into separate, distinct ones, with an added database feature.</p>
+        <p>
+            For example, the readBoundedLine() function was derived from the main function.  It takes in user input and handles validation.
+            <img src="images/enhancements/enhancement-1-Readboundedline-function.png">
+        </p>
+        <p>
+            To test the program, two Python files are included with example input--one valid and one invalid.  Below is the example with the exploit.
+            <img src="images/enhancements/enhancement-1-Pythonwithexploit-code.png">
+            <img src="images/enhancements/enhancement-1-Pythonwithexploit-run.png">
+        </p>
+        <p>
+            After receiving input, the program displays the results and error statuses.
+            <img src="images/enhancements/enhancement-1-Console-output.png">
+        </p>
+        <p>
+            Finally, the database portion stores important metadata about each input event for reporting.  insertResult() creates a prepared SQL statement to prevent SQL injection.
+            <img src="images/enhancements/enhancement-3-Insertresult-function.png">
+            <img src="images/enhancements/enhancement-3-Database-info.png">
+        </p>
+        <p>
+            To view my source code, click <a href="">here</a>.
+        </p>
+
+    </div>
+</body>
