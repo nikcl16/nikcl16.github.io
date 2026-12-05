@@ -1,47 +1,42 @@
 <!DOCTYPE html>
 <html lang="en">
 
-
-<!--The head contains metadata about our page and it's the place where we can load css files (for -->
-<!--styling) and javascript files.-->
 <head>
 
-    <meta name="author" content="Stephan Risi">
+    <meta name="author" content="Nikki Buffington">
     <meta charset="utf-8">
     <!--<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">-->
 
-    <!-- Load JQuery and Bootstrap. They are javascript library that handle the layouting for us.-->
+    <!-- Load JQuery and Bootstrap. They are javascript libraries that handle the layouting.-->
     <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css" integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous">
     <script src="https://code.jquery.com/jquery-3.4.1.min.js" integrity="sha256-CSXorXvZcTkaix6Yvo6HppcZGetbYMGWSFlBw8HfCJo=" crossorigin="anonymous"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js" integrity="sha384-UO2eT0CpHqdSJQ6hJty5KVphtPhzWj9WO1clHTMGa3JDZwrnQq4sF86dIHNDz0W1" crossorigin="anonymous"></script>
     <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js" integrity="sha384-JjSmVgyd0p3pXB1rRibZUAYoIIy6OrQ6VrjIEaFf/nJGzIxFDsf4x0xIM+B07jRM" crossorigin="anonymous"></script>
 
-    <!--Set the title for the page-->
     <title>Nikki Buffington's Page</title>
 
-    <!-- The nav bar remains the same for every page, so by defining it in only one file, we only
-     need to edit it in one place when we make changes to it. -->
+    <!-- The nav bar -->
     <script> $(function(){$("#header").load("header.html");});</script>
 
-    <!-- Import the css file, which defines how our website looks -->
+    <!-- Import the css file, which defines how the website looks -->
     <link href="css/main.css" rel="stylesheet">
 
 </head>
 
 
-<!--We define the elements that we actually want to display in the body element-->
+<!-- Define the elements to display -->
 <body>
 
-    <!--This element is a placeholder for the header with the navbar, which we load above-->
+    <!-- Placeholder for the header with the nav bar -->
     <div id="header"></div>
 
     <div class="column">
 
-        <!--h1 stands for heading 1, the largest kind of header. You can add smaller headings with h2, h3 etc.-->
         <h1 id="setup">Code Review</h1>
 
-        <!--p stands for paragraph, the main text building blocks we're working with.-->
-        <p>Welcome!</p>
-        <p>Before I began enhancing my chosen artifacts, I first analyzed and revised them, checking for significant security, structure, documentation, and variable issues.</p>
+        <p>
+            Before I began enhancing my chosen artifacts, I first analyzed and revised them, checking for significant security, structure, documentation, and variable issues.<br>
+            The major components of my code review included improving readability and documentation, and fixing variable types for greater security.
+        </p>
         <p>To view my code review recording, click this <a href="https://drive.google.com/file/d/1BXtvu2xzSw1MY1igf7PQOx1txs1zWJl-/view?usp=sharing">Google Drive link</a></p>
 
     </div>
