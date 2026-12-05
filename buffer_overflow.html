@@ -36,25 +36,25 @@
         <p>The Buffer Overflow Program focuses on security through input validation and bookkeeping through a simple SQLite database.</p>
         <p>After <a href="code_review.html">code reviewing</a> the original program, I separated what was initially only a main function into separate, distinct ones, with an added database feature.</p>
         <p>
-            For example, the readBoundedLine() function was derived from the main function.  It takes in user input and handles validation.
+            For example, the readBoundedLine() function was derived from the main function.  It takes in user input and handles validation.<br>
             <img src="images/enhancements/enhancement-1-Readboundedline-function.png">
         </p>
         <p>
-            To test the program, two Python files are included with example input--one valid and one invalid.  Below is the example with the exploit.
+            To test the program, two Python files are included with example input--one valid and one invalid.  Below is the example with the exploit.<br>
             <img src="images/enhancements/enhancement-1-Pythonwithexploit-code.png">
             <img src="images/enhancements/enhancement-1-Pythonwithexploit-run.png">
         </p>
         <p>
-            After receiving input, the program displays the results and error statuses.
+            After receiving input, the program displays the results and error statuses.<br>
             <img src="images/enhancements/enhancement-1-Console-output.png">
         </p>
         <p>
-            Finally, the database portion stores important metadata about each input event for reporting.  insertResult() creates a prepared SQL statement to prevent SQL injection.
+            Finally, the database portion stores important metadata about each input event for reporting.  insertResult() creates a prepared SQL statement to prevent SQL injection.<br>
             <img src="images/enhancements/enhancement-3-Insertresult-function.png">
             <img src="images/enhancements/enhancement-3-Database-info.png">
         </p>
         <p>
-            To view my source code, click <a href="">here</a>.
+            To view my source code, visit my <a href="https://github.com/nikcl16/BufferOverflowProgram">GitHub repository</a>.
         </p>
 
     </div>
