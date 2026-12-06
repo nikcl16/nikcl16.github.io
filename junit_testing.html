@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta name="author" content="Nikki Buffington">
+    <meta charset="utf-8">
+    <!--<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">-->
+
+    <!-- Load JQuery and Bootstrap. They are javascript libraries that handle the layouting.-->
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css" integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous">
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js" integrity="sha256-CSXorXvZcTkaix6Yvo6HppcZGetbYMGWSFlBw8HfCJo=" crossorigin="anonymous"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js" integrity="sha384-UO2eT0CpHqdSJQ6hJty5KVphtPhzWj9WO1clHTMGa3JDZwrnQq4sF86dIHNDz0W1" crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js" integrity="sha384-JjSmVgyd0p3pXB1rRibZUAYoIIy6OrQ6VrjIEaFf/nJGzIxFDsf4x0xIM+B07jRM" crossorigin="anonymous"></script>
+
+    <title>Automated JUnit Testing Tool</title>
+
+    <!-- The nav bar -->
+    <script> $(function(){$("#header").load("header.html");});</script>
+
+    <!-- Import the css file, which defines how the website looks -->
+    <link href="css/main.css" rel="stylesheet">
+
+</head>
+
+
+<!-- Define the elements to display -->
+<body>
+
+    <!-- Placeholder for the header with the nav bar -->
+    <div id="header"></div>
+
+    <div class="column">
+        
+﻿       <h1>Automated JUnit Testing Tool</h1>
+
+        <p>
+            The Automated JUnit Testing Tool implements JUnit 5 testing with the <a href="https://pitest.org/">Pitest mutation testing plugin</a> by Henry Coles.  By default, it tests various generalized Java classes.
+        </p>
+        <p>
+            Without the Pitest plugin, the JUnit 5 tests only return coverage information.  Shown below, the program has 100% coverage.<br>
+            <img src="images/enhancements/enhancement-2-Junit-test-button.png">
+            <img src="images/enhancements/enhancement-2-Junit-test-results.png">
+        </p>
+        <p>
+            This information is not sufficient for thorough code testing.  Thus, I added the plugin to the project using its pom.xml file:<br>
+            <img src="images/enhancements/enhancement-2-Pitest-plugin.png">
+        </p>
+        <p>
+            Running the Pitest tests generated the following report, along with status indicators for individual tests.<br>
+            <img src="images/enhancements/enhancement-2-Test-command.png">
+            <img src="images/enhancements/enhancement-2-Pitest-coverage-report.png">
+        </p>
+        <p>
+            To view my source code, visit my <a href="https://github.com/nikcl16/AutomatedJUnitTestingTool">GitHub repository</a>.
+        </p>
+
+    </div>
+</body>
