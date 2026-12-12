@@ -33,28 +33,66 @@
         
 ﻿       <h1>Buffer Overflow Program</h1>
 
-        <p>The Buffer Overflow Program focuses on security through input validation and bookkeeping through a simple SQLite database.</p>
+        <ul>
+            <li><a href="#narrative1">Enhancement One Narrative</a></li>
+            <li><a href="#narrative3">Enhancement Three Narrative</a></li>
+            <li><a href="#bo_functions">Program Functions</a></li>
+        </ul>
+
+        <h2 id="narrative1">Enhancement One Narrative</h2>
+
+        <p>
+          The artifact for Enhancement One, the Buffer Overflow Program, receives user input and validates it to prevent buffer overflow.  The program truncates input larger than 19 bytes, and two Python files are included with example input (one that should fail and one that should succeed).  The C++ program was created in July of 2026, for CS 405 Secure Coding, to practice input validation, recognition of variable memory sizes, and the use of null terminators.
+        </p>
+        <p>
+          It is included in the Computer Science Capstone because of its focus on secure coding and expandability.  Since the original program is simple, there are many ways to expand it.  The artifact demonstrates familiarity with C++ variables—specifically, C-style strings, which use the null terminator.  Since this is the case, where a 20-byte limit is enforced, the program really checks for 19 bytes.  Enhancement One involves expanding the Buffer Overflow Program in terms of security, documentation, and modularity.  Because the program originally didn’t contain loops but does now with the enhancement, cin.ignore() statements were necessary to clear the input stream.  Without them, the leftover text gets used as the next input, causing unexpected behavior.  Additionally, what was initially a single main function is split into multiple functions for better organization and clarity.
+        </p>
+        <p>
+          With this enhancement, course outcomes #2, #3, and #5 are met.  Outcome #2 describes professional-quality communication of the enhancements, which this narrative, along with the Enhancement Two and Three narratives, will accomplish.  Outcome #3 outlines effectively designing a computing solution while managing possible trade-offs, which is achieved by Enhancement One—the added loops and security measures made the main function lengthy, so it was split into multiple parts and documented more precisely to retain readability.  Finally, Outcome #5 emphasizes a security mindset when coding, which was also achieved during this enhancement through thorough input validation and, of course, buffer overflow prevention.
+        </p>
+        <p>
+          During the process of enhancing and modifying the artifact, I learned about several nuances of C++, like the different functions used for character arrays versus strings.  I also learned about the XML documentation format, which helped me label the components of my code neatly and communicate clearly about what each function and parameter does.
+        </p>
+
+        <h2 id="narrative3">Enhancement Three Narrative</h2>
+
+        <p>
+            Enhancement Three of the Computer Science Capstone also involves the Buffer Overflow Program artifact.  After Enhancement One improved it, it gained greater depth and organization through the addition of multiple functions and changes to variables.
+        </p>
+        <p>
+            The Buffer Overflow Program is an important addition to the ePortfolio for its emphasis on security—namely, input validation.  Furthermore, Enhancement Three demonstrates familiarity with database management and with integrating SQLite with C++ through the added database feature and automatic event recording.  Specifically, it improves the artifact’s reportability by storing input data, error flags, and timestamps in a SQLite table.
+        </p>
+        <p>
+            With the completion of Enhancement Three, all five course outcomes are achieved.  Enhancements One and Two covered outcomes #2-5, and Enhancement Three, along with this narrative, covers outcomes #1, #2, and #5.  Outcome #1, emphasizing collaborative environments, is accomplished by the enhancement’s involvement in both the security and database management subtopics of computer science.
+        </p>
+        <p>
+            While creating Enhancement Three, I learned more about how C++ can interact with SQLite and how to create an organized, functional Database class that prevents SQL injection through a prepared-statement function.  While integrating the database component was difficult at first, using the SQLite3 documentation and other online educational articles helped me significantly.
+        </p>
+
+        <h2 id="bo_functions">Program Functions</h2>
+
         <p>After <a href="code_review.html">code reviewing</a> the original program, I separated what was initially only a main function into separate, distinct ones, with an added database feature.</p>
         <p>
             For example, the readBoundedLine() function was derived from the main function.  It takes in user input and handles validation.<br>
-            <img src="images/enhancements/enhancement-1-Readboundedline-function.png">
+            <img src="images/enhancements/enhancement-1-Readboundedline-function.png" alt="The readBoundedLine() function with user input, input capacity, and database parameters">
         </p>
         <p>
             To test the program, two Python files are included with example input--one valid and one invalid.  Below is the example with the exploit.<br>
-            <img src="images/enhancements/enhancement-1-Pythonwithexploit-code.png">
-            <img src="images/enhancements/enhancement-1-Pythonwithexploit-run.png">
+            <img src="images/enhancements/enhancement-1-Pythonwithexploit-code.png" alt="Python print statement containing 32 of the letter 'A' and 'HarryHacker99'"><br>
+            <img src="images/enhancements/enhancement-1-Pythonwithexploit-run.png" alt="Console output of the Python print statement">
         </p>
         <p>
             After receiving input, the program displays the results and error statuses.<br>
-            <img src="images/enhancements/enhancement-1-Console-output.png">
+            <img src="images/enhancements/enhancement-1-Console-output.png" alt="The program's console output. 'Hello!' is entered, and the program displays 'false' for the 'too long,' 'input error,' and 'copy error' flags, with a status of accepted. The 'HarryHacker99' string with 32 'A's is entered, and the 'too long' flag is printed as 'true.'">
         </p>
         <p>
             Finally, the database portion stores important metadata about each input event for reporting.  insertResult() creates a prepared SQL statement to prevent SQL injection.<br>
-            <img src="images/enhancements/enhancement-3-Insertresult-function.png">
-            <img src="images/enhancements/enhancement-3-Database-info.png">
+            <img src="images/enhancements/enhancement-3-Insertresult-function.png" alt="The insertResult() function, which creates a prepared SQL insert statement"><br>
+            <img src="images/enhancements/enhancement-3-Database-info.png" alt="The 'Database Info' portion of the console output, showing the 'Hello!' and 'HarryHacker99' records with IDs of 1 and 2 and a too_long value of 1 for the latter.">
         </p>
         <p>
-            To view the source code, visit my <a href="https://github.com/nikcl16/BufferOverflowProgram">GitHub repository</a>.
+            <a href="https://github.com/nikcl16/BufferOverflow_Original">View the Original Source Code</a><br>
+            <a href="https://github.com/nikcl16/BufferOverflow">View the Enhanced Source Code</a>
         </p>
 
     </div>
