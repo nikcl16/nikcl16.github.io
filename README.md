@@ -1,7 +1,3 @@
-# Github Pages Tutorial  
-This repository contains a tutorial on how to use [Github Pages](https://pages.github.com/) to host
-a personal website. 
+# Nikki Buffington's ePortfolio
 
-You can work your way through the tutorial at 
-[https://srisi.github.io/github_pages_tutorial/](https://srisi.github.io/github_pages_tutorial/). 
-
+This repository contains my work for CS 499 Computer Science Capstone, view it at [nikcl16.github.io](https://nikcl16.github.io/).
