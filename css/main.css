@@ -3,7 +3,7 @@ html {
 }
 
 body {
-    padding-top: 150px;
+    padding-top: 50px;
     font-family: et-book, Palatino, "Palatino Linotype", "Palatino LT STD", "Book Antiqua", Georgia, serif;
 }
 
@@ -34,11 +34,17 @@ p {
     line-height: 2rem;
 }
 
+ul {
+    font-size: 1.4rem;
+    list-style-type: square;
+}
+
 .demo_font_arial{
     font-family: arial, sans-serif;
 }
 
 img {
+    font-size: 1.0rem; /* formats alt text */
     max-width: 100%;
     height: auto;
     padding-top: 50px;
