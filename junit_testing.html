@@ -33,25 +33,45 @@
         
 ﻿       <h1>Automated JUnit Testing Tool</h1>
 
+        <ul>
+            <li><a href="#narrative2">Enhancement Two Narrative</a></li>
+            <li><a href="#jt_functions">Program Functions</a></li>
+        </ul>
+
+        <h2 id="narrative2">Enhancement Two Narrative</h2>
+
         <p>
-            The Automated JUnit Testing Tool implements JUnit 5 testing with the <a href="https://pitest.org/">Pitest mutation testing plugin</a> by Henry Coles.  By default, it tests various generalized Java classes.
+            The CS 320 Module Six Project artifact, used for Enhancement Two, comprises six production code files and six test files and is compatible with JUnit 5.  It focuses on the basics of JUnit testing, like maximizing test coverage.  It was created in December of 2025, meaning the code had to be updated due to deprecated components, such as the Date object’s initialization parameters, which have changed over time.
         </p>
         <p>
+            The artifact’s emphasis on automation and code testing proves its importance in the ePortfolio.  By implementing the Pitest plugin to improve the project's comprehensiveness, Enhancement Two demonstrates algorithmic skills.  Additionally, the variable changes made, such as replacing the deprecated Date objects with Calendar objects and adding constants that use clear naming conventions, show knowledge of data structures.
+        </p>
+        <p>
+            Initially, Enhancement Two was expected to achieve course outcome #4, which involves using innovative techniques and accomplishing industry-specific goals, but it ultimately achieved outcomes #2 and #3 instead.  These outcomes discuss effective communication and problem-solving while managing subsequent trade-offs.
+        </p>
+        <p>
+            As I enhanced and modified the CS 320 Module Six Project, I did extensive troubleshooting and research involving Eclipse, Maven, and the Pitest plugin.  Since the plugin is compatible with both Maven and Gradle projects, I learned more about the differences between them, which led me to choose working with a Maven project.  My research also included the various file hierarchy structures used in Java projects, which helped with my troubleshooting.
+        </p>
+
+        <h2 id="jt_functions">Program Functions</h2>
+
+        <p>
             Without the Pitest plugin, the JUnit 5 tests only return coverage information.  Shown below, the program has 100% coverage.<br>
-            <img src="images/enhancements/enhancement-2-Junit-test-button.png">
-            <img src="images/enhancements/enhancement-2-Junit-test-results.png">
+            <img src="images/enhancements/enhancement-2-Junit-test-button.png" alt="JUnit test button"><br>
+            <img src="images/enhancements/enhancement-2-Junit-test-results.png" alt="JUnit test results showing all passed">
         </p>
         <p>
             This information is not sufficient for thorough code testing.  Thus, I added the plugin to the project using its pom.xml file:<br>
-            <img src="images/enhancements/enhancement-2-Pitest-plugin.png">
+            <img src="images/enhancements/enhancement-2-Pitest-plugin.png" alt="pom.xml section with Pitest plugin, version 1.30.2, and version 1.2.3 of the Pitest JUnit 5 plugin">
         </p>
         <p>
             Running the Pitest tests generated the following report, along with status indicators for individual tests.<br>
-            <img src="images/enhancements/enhancement-2-Test-command.png">
-            <img src="images/enhancements/enhancement-2-Pitest-coverage-report.png">
+            <img src="images/enhancements/enhancement-2-Test-command.png" alt="Maven command to compile PIT tests"><br>
+            <img src="images/enhancements/enhancement-2-Pitest-coverage-report.png" alt="Pitest coverage report showing 100% line coverage, 84% mutation coverage, and 84% test strength">
         </p>
         <p>
-            To view the source code, visit my <a href="https://github.com/nikcl16/AutomatedJUnitTestingTool">GitHub repository</a>.
+            <a href="https://github.com/nikcl16/AutomatedJUnitTestingTool_Original">View the Original Source Code</a><br>
+            <a href="https://github.com/nikcl16/AutomatedJUnitTestingTool">View the Enhanced Source Code</a>
         </p>
 
     </div>
