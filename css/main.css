@@ -5,6 +5,7 @@ html {
 body {
     padding-top: 50px;
     font-family: et-book, Palatino, "Palatino Linotype", "Palatino LT STD", "Book Antiqua", Georgia, serif;
+    background-color: #FFFEE6;
 }
 
 .column {
@@ -16,6 +17,10 @@ body {
     padding-bottom: 10%;
 }
 
+/* custom navbar background color */
+.bg-custom {
+    background-color: #FCFAC5;
+}
 
 h1 {
     font-weight: 400;
